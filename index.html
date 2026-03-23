@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeevan A| Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  position: sticky;
+  top: 0;
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+nav h1 {
+  color: #38bdf8;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h2 {
+  font-size: 2.8rem;
+}
+
+.hero-text span {
+  color: #38bdf8;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  opacity: 0.8;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #38bdf8;
+  color: #000;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #0ea5e9;
+}
+
+.hero-img img {
+  width: 200px;
+  border-radius: 20px;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* SECTION */
+section {
+  padding: 80px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 2rem;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(56,189,248,0.3);
+}
+
+/* SKILLS */
+.skills span {
+  display: inline-block;
+  background: #38bdf8;
+  color: #000;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin: 5px;
+  font-size: 14px;
+}
+
+
+/*EDUCATION*/
+#education{
+  padding:50px;
+  bachground-color:#f9f9f9;
+}
+
+#education h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.education-item{
+  background:black;
+  padding:20px;
+  margin:15px auto;
+  border-left:5px auto;
+  border-radius:8px;
+  max-width:700px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.education-item h3{
+  margin-bottom:10px;
+  color:white;
+}
+
+/* CONTACT */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact input, .contact textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+.contact button {
+  margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>Jeevan A</h1>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h2>Hi, I'm <span>Jeevan A</span></h2>
+    <p>Innovative Developer crafting modern, scalable, and high-performance digital experiences.</p>
+    <a href="jeevan.docx"class="btn">Download Resume</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="jeevan.png.jpeg" alt="profile">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    Hi,I am a passionate BCA student with a strong foundation in computer science and software development.I thrive on creating elegant solutions to complex problems and am constantly eager to learn new technologies.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Project One</h3>
+      <p>Modern web app with responsive UI and dynamic features.</p>
+    </div>
+
+    <div class="card">
+      <h3>Project Two</h3>
+      <p>Full-stack application optimized for performance.</p>
+    </div>
+
+    <div class="card">
+      <h3>Project Three</h3>
+      <p>Creative UI/UX design with engaging animations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills" style="text-align:center;">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+    <span>R/C</span>
+  </div>
+</section>
+
+<!-- EDUCATION  -->
+ <section id="education">
+  <div class="container">
+    <h2>Education</h2>
+<div class="education-item">
+  <h3>Bachelor of computer application(BCA)</h3>
+  <p><strong>College:</strong>Seshadripuram College Tumakuru</p>
+  <p><strong>University:</strong>Tumkur University</p>
+  <p><strong>Year:</strong>2023-2026</p>
+  <p><strong>Percentage:</strong>7.5 CGPA</p>
+</div>
+
+<div class="education-item">
+  <h3>Higher Secondary(12th)</h3>
+  <p><strong>College:</strong>Vidyavahini PU College Tumakuru</p>
+  <p><strong>Board:</strong>state</p>
+  <p><strong>Year:</strong>2021-23</p>
+  <p><strong>Percentage:</strong>79%</p>
+</div>
+
+<div class="education-item">
+  <h3>Secondary School(10th)</h3>
+  <p><strong>School:</strong>Priya English School gubbi</p>
+  <p><strong>Board:</strong>state</p>
+  <p><strong>Year:</strong>2020-2021</p>
+  <p><strong>Percentage:</strong>75%</p>
+</div>
+  </div>
+ </section>
+
+
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact</h2>
+  <form>
+    <input type="text" placeholder="Jeevan A" required>
+    <input type="email" placeholder="jeevanachar07@gmail.com" required>
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button class="btn">Send Message</button>
+  </form>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Jeevan A| All Rights Reserved
+</footer>
+
+</body>
+</html>
